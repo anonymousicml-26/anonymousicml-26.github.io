@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DGPCrafter: Reliable Novel View Synthesis via Disentangled Geometry Prior</title>
+  
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+  
+  <style>
+    body {
+      font-family: 'Google Sans', sans-serif;
+      background-color: #fafafa;
+      padding-bottom: 50px;
+    }
+    .main-title {
+      margin-top: 3rem;
+      margin-bottom: 3rem;
+      font-weight: bold;
+    }
+    .figure-container {
+      background: white;
+      border-radius: 8px;
+      padding: 2rem;
+      margin-bottom: 3rem;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+    .video-subtitle {
+      font-size: 0.9rem;
+      font-weight: 500;
+      margin-bottom: 0.5rem;
+      color: #555;
+    }
+    .figure-caption {
+      margin-top: 1.5rem;
+      font-size: 1.25rem;
+      font-weight: bold;
+      color: #333;
+    }
+    video {
+      border-radius: 6px;
+      background: #eee;
+    }
+    img {
+      border-radius: 6px;
+      width: 100%;
+      background: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container is-widescreen">
+    
+    <h1 class="title is-2 has-text-centered main-title">DGPCrafter: Reliable Novel View Synthesis via Disentangled Geometry Prior</h1>
+    <h2 class="subtitle is-4 has-text-centered">Additional Results</h2>
+    
+    <!-- Figure 1 -->
+    <div class="figure-container">
+      <div class="columns is-vcentered">
+        
+        <div class="column is-8">
+          <div class="columns is-mobile">
+            <div class="column is-narrow has-text-centered" style="display:flex;align-items:center;justify-content:center;">
+              <div style="writing-mode:vertical-lr;transform:rotate(180deg);font-size:1em;font-weight:bold;color:#888;">Viewcrafter</div>
+            </div>
+            <div class="column has-text-centered">
+              <div class="video-subtitle">Geometry Prior</div>
+              <video autoplay controls muted loop playsinline width="100%">
+                <source src="static/videos/output/vc_rabbit_points_4.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="column has-text-centered">
+              <div class="video-subtitle">Output</div>
+              <video autoplay controls muted loop playsinline width="100%">
+                <source src="static/videos/vc_outputs.mp4" type="video/mp4">
+              </video>
+            </div>
+          </div>
+          
+          <div class="columns is-mobile mt-2">
+            <div class="column is-narrow has-text-centered" style="display:flex;align-items:center;justify-content:center;">
+              <div style="writing-mode:vertical-lr;transform:rotate(180deg);font-size:1em;font-weight:bold;color:#888;">Ours</div>
+            </div>
+            <div class="column has-text-centered">
+              <div class="video-subtitle">Geometry Prior</div>
+              <video autoplay controls muted loop playsinline width="100%">
+                <source src="static/videos/output/ours_rb_pts.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="column has-text-centered">
+              <div class="video-subtitle">Output <span style="font-size:0.7em; vertical-align:middle;">(w the video model of ViewCrafter)</span></div>
+              <video autoplay controls muted loop playsinline width="100%">
+                <source src="static/videos/ours_w_vc_2.mp4" type="video/mp4">
+              </video>
+            </div>
+          </div>
+        </div>
+
+        <div class="column is-4 has-text-centered">
+          <div class="video-subtitle">Our results <span style="font-size:0.7em; vertical-align:middle;">(w the video model of Ours)</span></div>
+          <video autoplay controls muted loop playsinline width="100%">
+            <source src="static/videos/output/ours_rb_video.mp4" type="video/mp4">
+          </video>
+        </div>
+
+      </div>
+      <p class="has-text-centered figure-caption">Figure 1. Framework Comparison (Same Backbone Analysis)</p>
+    </div>
+
+    <!-- Figure 2 -->
+    <div class="figure-container">
+      <div class="columns is-centered">
+        <div class="column is-10">
+          <figure class="image">
+            <img src="static/images/cmp2.png" alt="More Evaluation Results">
+          </figure>
+        </div>
+      </div>
+      <p class="has-text-centered figure-caption">Figure 2. More Evaluation Results</p>
+    </div>
+
+    <!-- Figure 3 -->
+    <div class="figure-container">
+      <div class="columns is-centered">
+        <div class="column is-12">
+          <div class="columns is-mobile">
+            <div class="column has-text-centered">
+              <video autoplay controls muted loop playsinline width="100%">
+                <source src="static/videos/large_left.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="column has-text-centered">
+              <video autoplay controls muted loop playsinline width="100%">
+                <source src="static/videos/large_zoomin.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="column has-text-centered">
+              <video autoplay controls muted loop playsinline width="100%">
+                <source src="static/videos/large_up.mp4" type="video/mp4">
+              </video>
+            </div>
+          </div>
+          <div class="columns is-mobile mt-2">
+            <div class="column has-text-centered">
+              <video autoplay controls muted loop playsinline width="100%">
+                <source src="static/videos/large_right.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="column has-text-centered">
+              <video autoplay controls muted loop playsinline width="100%">
+                <source src="static/videos/large_zoomout.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="column has-text-centered">
+              <video autoplay controls muted loop playsinline width="100%">
+                <source src="static/videos/large_down.mp4" type="video/mp4">
+              </video>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="has-text-centered figure-caption">Figure 3. Generation with larger viewpoint changes</p>
+    </div>
+
+    <!-- Figure 4 -->
+    <div class="figure-container">
+      <div class="columns is-mobile is-centered">
+        <div class="column is-5 has-text-centered">
+          <div class="video-subtitle">GT</div>
+          <img src="static/images/bonsai_gt.png" alt="GT">
+        </div>
+        <div class="column is-5 has-text-centered">
+          <div class="video-subtitle">Unrealistic 3D Prior</div>
+          <img src="static/images/bonsai_gen.png" alt="Unrealistic 3D Prior">
+        </div>
+      </div>
+      <p class="has-text-centered figure-caption">Figure 4. SAM3D Limitations</p>
+    </div>
+
+    <!-- Figure 5 -->
+    <div class="figure-container">
+      <div class="columns is-centered">
+        <div class="column is-10">
+          <figure class="image">
+            <img src="static/images/method.png" alt="Training Pipeline">
+          </figure>
+        </div>
+      </div>
+      <p class="has-text-centered figure-caption">Figure 5. Training Pipeline.</p>
+    </div>
+
+    <!-- Figure 6 -->
+    <div class="figure-container">
+      <div class="columns is-centered">
+        <div class="column is-8 has-text-centered">
+          <video autoplay controls muted loop playsinline width="100%">
+            <source src="static/videos/autoregressive.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+      <p class="has-text-centered figure-caption">Figure 6. Long Sequence Generation (320 frames / 4 chunks)</p>
+    </div>
+
+  </div>
+
+</body>
+</html>
